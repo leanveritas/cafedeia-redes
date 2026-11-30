@@ -1,6 +1,10 @@
 {
   "nota": "IDs de entradas de cafedeia.com que ya tienen tarjeta. Las entradas con ID <= base_id ya están cubiertas o se omitieron a propósito.",
   "base_id": 770,
-  "ultimo_tema": "light",
-  "procesados": []
+  "ultimo_tema": "dark",
+  "procesados": [
+    787,
+    790,
+    793
+  ]
 }
