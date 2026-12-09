@@ -1,0 +1,71 @@
+TEXTOS PARA REDES — Café de IA
+Instagram (enlace en la bio) y Facebook/Threads (enlace directo). El número coincide con la tarjeta.
+
+============================================================
+01 · Microsoft pide regular la IA: plan de 5 puntos al Congreso
+Tarjeta: 01-microsoft-pide-regular-ia.jpg
+Artículo: https://cafedeia.com/microsoft-pide-regular-ia/
+
+— INSTAGRAM —
+⚖️ Una de las empresas que más invierte en IA pide que la regulen por ley.
+
+Brad Smith, presidente de Microsoft, propone 5 puntos al Congreso de EE. UU.: límites legales, pruebas de seguridad antes de cada lanzamiento y más control sobre quién usa los modelos más potentes. La meta: una ley en el primer semestre de 2027.
+
+👉 Lee el artículo completo en cafedeia.com (enlace en la bio) ☕
+
+#CafeDeIA #InteligenciaArtificial #IAenEspañol #RegulacionIA #Microsoft #EticaIA
+
+— FACEBOOK / THREADS —
+⚖️ Una de las empresas que más invierte en IA pide que la regulen por ley.
+
+Brad Smith, presidente de Microsoft, propone 5 puntos al Congreso de EE. UU.: límites legales, pruebas de seguridad antes de cada lanzamiento y más control sobre quién usa los modelos más potentes. La meta: una ley en el primer semestre de 2027.
+
+👉 Léelo en cafedeia.com: https://cafedeia.com/microsoft-pide-regular-ia/
+
+#CafeDeIA #InteligenciaArtificial #IAenEspañol #RegulacionIA #Microsoft #EticaIA
+
+============================================================
+02 · Word2vec: la IA que aprendió a sumar y restar palabras
+Tarjeta: 02-word2vec-palabras-numeros.jpg
+Artículo: https://cafedeia.com/word2vec-palabras-numeros/
+
+— INSTAGRAM —
+🧮 ¿Y si pudieras restar «hombre» a «rey», sumar «mujer» y obtener «reina»?
+
+En 2013, un equipo de Google creó Word2vec: convirtió cada palabra en una lista de números y las computadoras empezaron a hacer cuentas con el significado. También aprendió los prejuicios de los textos que leyó.
+
+👉 Lee el artículo completo en cafedeia.com (enlace en la bio) ☕
+
+#CafeDeIA #InteligenciaArtificial #IAenEspañol #Word2vec #HistoriaDeLaIA #Embeddings
+
+— FACEBOOK / THREADS —
+🧮 ¿Y si pudieras restar «hombre» a «rey», sumar «mujer» y obtener «reina»?
+
+En 2013, un equipo de Google creó Word2vec: convirtió cada palabra en una lista de números y las computadoras empezaron a hacer cuentas con el significado. También aprendió los prejuicios de los textos que leyó.
+
+👉 Léelo en cafedeia.com: https://cafedeia.com/word2vec-palabras-numeros/
+
+#CafeDeIA #InteligenciaArtificial #IAenEspañol #Word2vec #HistoriaDeLaIA #Embeddings
+
+============================================================
+03 · Apps Script con IA: automatiza Google Sheets en 15 minutos
+Tarjeta: 03-apps-script-ia.jpg
+Artículo: https://cafedeia.com/apps-script-ia/
+
+— INSTAGRAM —
+⚡ ¿Repites cada semana los mismos pasos en tu hoja de cálculo?
+
+Pídele a un asistente de IA el código de Apps Script y conviértelo en un botón dentro de Google Sheets: marca cobros vencidos, ordena listas o limpia formatos. Nivel principiante, en 10 a 15 minutos y con un ejemplo listo para copiar.
+
+👉 Lee el artículo completo en cafedeia.com (enlace en la bio) ☕
+
+#CafeDeIA #InteligenciaArtificial #IAenEspañol #GoogleSheets #Automatizacion #Productividad
+
+— FACEBOOK / THREADS —
+⚡ ¿Repites cada semana los mismos pasos en tu hoja de cálculo?
+
+Pídele a un asistente de IA el código de Apps Script y conviértelo en un botón dentro de Google Sheets: marca cobros vencidos, ordena listas o limpia formatos. Nivel principiante, en 10 a 15 minutos y con un ejemplo listo para copiar.
+
+👉 Léelo en cafedeia.com: https://cafedeia.com/apps-script-ia/
+
+#CafeDeIA #InteligenciaArtificial #IAenEspañol #GoogleSheets #Automatizacion #Productividad
