@@ -1,0 +1,26 @@
+{
+  "slug": "verificar-fotos-ia",
+  "url": "https://cafedeia.com/verificar-fotos-ia/",
+  "titulo": "Verificar fotos con IA",
+  "subtitulo": "Descubre si una imagen es real antes de reenviarla",
+  "datos": ["Nivel principiante", "10 minutos", "IA con opción gratuita"],
+  "pasos": [
+    {"t": "Guarda la imagen original.", "d": "Descárgala o haz una captura y recórtala para que solo quede la foto, sin textos ni botones alrededor."},
+    {"t": "Busca su origen.", "d": "Súbela a la búsqueda por imagen de Google (el ícono de cámara de Google Lens) y revisa dónde aparece, la fecha más antigua y si la publicaron medios confiables."},
+    {"t": "Revisa marcas de IA.", "d": "Adjunta la imagen en Gemini y pregunta «¿Se ha generado con IA?». Si encuentra SynthID, fue creada o editada con IA de Google. Si no, otra herramienta pudo crearla."},
+    {"t": "Pide un segundo par de ojos.", "d": "Pide a un asistente que señale detalles raros: manos, textos deformes, sombras o letreros. Son pistas, no un veredicto."},
+    {"t": "Protege tu información.", "d": "No subas fotos con cédulas, datos bancarios, contraseñas ni información confidencial de clientes o de tu empresa."},
+    {"t": "Concluye con calma.", "d": "Clasifícala como «confirmada», «fuera de contexto», «probablemente IA» o «sin confirmar». Si no está confirmada, no la reenvíes."}
+  ],
+  "cierre": {
+    "titulo": "Guárdalo para la próxima foto viral",
+    "texto": "El prompt listo para copiar y los errores comunes están en cafedeia.com (enlace en la bio).",
+    "reto": "Busca la última imagen «impactante» que te enviaron y verifícala con estos pasos."
+  },
+  "texto_redes": {
+    "hook": "🔎 ¿Esa foto viral es real, vieja o hecha con IA? Desliza y averígualo en 6 pasos.",
+    "body": "Con la búsqueda por imagen de Google, el verificador de Gemini y un asistente de IA, todos con opción gratuita, compruebas una imagen en unos 10 minutos antes de compartirla y quedar mal.",
+    "tags": "#VerificarFotos #Desinformacion #HabilidadesIA",
+    "guardar": "📌 Guárdalo para la próxima cadena del grupo familiar."
+  }
+}

@@ -212,7 +212,8 @@ def cierre(spec, total):
 def textos(spec, out, archivos):
     tr = spec["texto_redes"]
     base_tags = "#CafeDeIA #InteligenciaArtificial #IAenEspañol"
-    ig = (f"{tr['hook']}\n\n{tr['body']}\n\n💾 Guárdalo para tenerlo a mano y compártelo con quien lo necesite.\n"
+    guardar = tr.get("guardar", "💾 Guárdalo para tenerlo a mano y compártelo con quien lo necesite.")
+    ig = (f"{tr['hook']}\n\n{tr['body']}\n\n{guardar}\n"
           f"👉 El prompt completo está en cafedeia.com (enlace en la bio) ☕\n\n{base_tags} {tr['tags']}")
     fb = (f"{tr['hook']}\n\n{tr['body']}\n\n👉 Prompt completo en cafedeia.com: {spec['url']}\n\n{base_tags} {tr['tags']}")
     o = ["TEXTOS DEL CARRUSEL — Café de IA (Habilidad del día)",
