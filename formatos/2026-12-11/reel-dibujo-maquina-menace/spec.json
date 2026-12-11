@@ -1,0 +1,18 @@
+{
+  "slug": "maquina-menace",
+  "url": "https://cafedeia.com/maquina-menace/",
+  "guion": [
+    {"grande": "1961", "quien": "narrador", "texto": "Un científico británico construyó una IA con cajas de fósforos."},
+    {"quien": "tu", "texto": "¿Con cajas de fósforos?"},
+    {"grande": "304 cajas", "quien": "narrador", "texto": "Cada caja era una posición del tablero de tres en raya, llena de cuentas de colores."},
+    {"quien": "narrador", "texto": "Si ganaba, recibía cuentas extra. Si perdía, le quitaban la cuenta jugada."},
+    {"quien": "tu", "texto": "¿Y aprendió?"},
+    {"grande": "20 partidas", "quien": "narrador", "texto": "Tras unas veinte partidas ya conseguía empates con regularidad."},
+    {"quien": "narrador", "texto": "Hoy esa idea se llama aprendizaje por refuerzo."}
+  ],
+  "texto_redes": {
+    "hook": "📦 En 1961, una IA aprendió a jugar tres en raya… hecha con cajas de fósforos.",
+    "body": "La máquina MENACE usaba unas 304 cajas y cuentas de colores: premiaba las jugadas buenas y quitaba las malas. Es la misma idea del aprendizaje por refuerzo que usan muchas IA de hoy.",
+    "tags": "#MENACE #HistoriaDeLaIA #AprendizajePorRefuerzo"
+  }
+}

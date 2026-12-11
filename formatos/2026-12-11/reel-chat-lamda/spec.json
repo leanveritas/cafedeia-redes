@@ -1,0 +1,18 @@
+{
+  "slug": "lamda-google-ingeniero-consciente",
+  "url": "https://cafedeia.com/lamda-google-ingeniero-consciente/",
+  "guion": [
+    {"quien": "tu", "texto": "¿Una IA puede tener miedo?"},
+    {"grande": "2022", "quien": "narrador", "texto": "Un ingeniero de Google creyó que el chatbot LaMDA había cobrado conciencia."},
+    {"quien": "tu", "texto": "¿Por qué lo creyó?"},
+    {"quien": "narrador", "texto": "LaMDA dijo sentir un miedo muy profundo a que lo apagaran: «exactamente como la muerte»."},
+    {"quien": "tu", "texto": "¿Y qué pasó?"},
+    {"quien": "narrador", "texto": "Google calificó sus afirmaciones de «totalmente infundadas» y lo despidió en julio de 2022."},
+    {"quien": "narrador", "texto": "Estos sistemas predicen qué palabra encaja mejor después de otra. Sonar humano no es lo mismo que ser consciente."}
+  ],
+  "texto_redes": {
+    "hook": "🤖 Un chatbot dijo tener miedo a que lo apagaran… y un ingeniero le creyó.",
+    "body": "En 2022, un ingeniero de Google aseguró que LaMDA había cobrado conciencia y terminó despedido. La lección: una IA que predice palabras puede sonar muy humana sin sentir nada.",
+    "tags": "#LaMDA #HistoriaDeLaIA #Chatbots"
+  }
+}

@@ -2,6 +2,7 @@
 
 Uso: python3 reel_pizarra.py spec.json carpeta_salida
 Requiere Pillow y ffmpeg (sin navegador).
+Si el spec no trae "escenas", arma la pizarra sola a partir del "guion" común (ver reel_comun.py).
 
 spec.json:
 {
@@ -269,8 +270,40 @@ def facilitar(p):
     return 0.5 - 0.5 * math.cos(math.pi * max(0, min(1, p)))
 
 
+def desde_guion(spec):
+    """Convierte el guion común (ver reel_comun.py) en escenas de pizarra con maquetación automática."""
+    colores = ["azul", "morado", "caramelo"]
+    escenas = []
+    for i, b in enumerate(spec["guion"]):
+        el, t, y = [], 0.0, 360
+        c = colores[i % len(colores)]
+        if b.get("grande"):
+            el.append({"tipo": "texto", "t": b["grande"], "y": y, "size": 200, "color": c, "ini": 0, "dur": 0.7})
+            t, y = 0.8, 640
+        texto = b["texto"].replace("*", "")
+        size = 104 if len(texto) < 60 else 88
+        tx = Texto({"t": texto, "y": y, "size": size, "ancho": 920})
+        dur_txt = round(min(2.6, 0.5 + len(texto) / 30), 2)
+        el.append({"tipo": "texto", "t": texto, "y": y, "size": size, "ancho": 920,
+                   "color": "cafe" if b.get("quien") != "tu" else "morado", "ini": t, "dur": dur_txt})
+        t += dur_txt + 0.1
+        yb = y + len(tx.lineas) * int(size * 1.12) + 30
+        el.append({"tipo": "trazo", "puntos": [[220, yb], [540, yb + 10], [860, yb - 6]], "color": c, "grosor": 12,
+                   "ini": t, "dur": 0.35})
+        t += 0.35
+        escenas.append({"dur": round(t + 1.3, 2), "elementos": el, "portada": i == 0})
+    escenas.append({"dur": 3.6, "elementos": [
+        {"tipo": "logo", "y": 480, "size": 260, "ini": 0.0, "dur": 0.5},
+        {"tipo": "texto", "t": spec.get("cierre", "La historia completa está en"), "y": 830, "size": 84, "color": "cafe", "ini": 0.4, "dur": 0.8},
+        {"tipo": "texto", "t": "cafedeia.com", "y": 940, "size": 120, "color": "azul", "ini": 1.2, "dur": 0.6},
+        {"tipo": "texto", "t": "Guárdalo y compártelo", "y": 1160, "size": 90, "color": "morado", "ini": 1.9, "dur": 0.7}]})
+    return escenas
+
+
 def main():
     spec = json.load(open(sys.argv[1]))
+    if "escenas" not in spec:
+        spec["escenas"] = desde_guion(spec)
     out = sys.argv[2]
     os.makedirs(out, exist_ok=True)
     fondo = pizarra()

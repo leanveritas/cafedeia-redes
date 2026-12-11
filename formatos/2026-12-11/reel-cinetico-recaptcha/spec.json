@@ -1,0 +1,18 @@
+{
+  "slug": "recaptcha-digitalizar-libros",
+  "url": "https://cafedeia.com/recaptcha-digitalizar-libros/",
+  "guion": [
+    {"grande": "¿Robot?", "texto": "¿Alguna vez escribiste dos palabras torcidas para demostrar que *no* eras un *robot?*"},
+    {"texto": "Si fue con *reCAPTCHA,* es muy probable que estuvieras *digitalizando* *libros* gratis."},
+    {"grande": "60 millones", "texto": "de CAPTCHA se resolvían cada día en 2007, unos *10* *segundos* cada uno."},
+    {"grande": "150.000 h", "texto": "de esfuerzo humano diario que se iban a la *basura.*"},
+    {"grande": "2 palabras", "texto": "Una comprobaba que eras humano. La otra venía de un *libro* *escaneado.*"},
+    {"grande": "99,1 %", "texto": "de precisión al transcribir, frente al *83,5 %* del OCR."},
+    {"texto": "Un pequeño gesto, repetido por *millones* de personas, logró lo que ninguna máquina conseguía sola."}
+  ],
+  "texto_redes": {
+    "hook": "🤖 ¿Escribiste palabras torcidas para demostrar que no eras un robot? Quizá estabas digitalizando libros.",
+    "body": "reCAPTCHA mostraba dos palabras: una para comprobar que eras humano y otra sacada de un libro escaneado que el OCR no podía leer. Así millones de personas ayudaron a digitalizar textos antiguos.",
+    "tags": "#reCAPTCHA #HistoriaDeLaIA #Curiosidades"
+  }
+}
