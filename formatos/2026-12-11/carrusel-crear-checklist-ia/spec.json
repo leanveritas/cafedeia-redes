@@ -1,0 +1,26 @@
+{
+  "slug": "crear-checklist-ia",
+  "url": "https://cafedeia.com/crear-checklist-ia/",
+  "titulo": "Crear checklist con IA",
+  "subtitulo": "Evita olvidos en 10 minutos, sin depender de la memoria",
+  "datos": ["Nivel principiante", "10 minutos", "IA con opción gratuita"],
+  "pasos": [
+    {"t": "Elige un solo proceso.", "d": "Escoge una tarea que repites al menos una vez por semana y en la que alguna vez se te olvidó algo."},
+    {"t": "Cuéntalo como lo haces hoy.", "d": "Escribe en desorden los pasos que recuerdas, aunque falten algunos."},
+    {"t": "Protege tu información.", "d": "No incluyas contraseñas, números de cédula, datos bancarios ni información confidencial de clientes o de tu empresa. Escribe «clave del sistema» o «cliente A» en su lugar."},
+    {"t": "Pide que te entreviste.", "d": "Usa el prompt del artículo para que la IA te haga preguntas antes de armar la lista. Así salen los pasos que das por obvios."},
+    {"t": "Revisa el borrador.", "d": "Quita lo que no aplica, corrige el orden y marca los pasos críticos, esos que causan problemas serios si se omiten."},
+    {"t": "Pruébala una vez de verdad.", "d": "Sigue la lista la próxima vez que hagas la tarea y anota lo que faltó o sobró."},
+    {"t": "Ajusta y guárdala a mano.", "d": "Pide a la IA la versión final y guárdala en tus notas, impresa junto a la caja o compartida con tu equipo."}
+  ],
+  "cierre": {
+    "titulo": "Guárdalo para tu próxima tarea repetitiva",
+    "texto": "El prompt listo para copiar y los errores comunes están en cafedeia.com (enlace en la bio).",
+    "reto": "Piensa en la última vez que se te olvidó algo importante y crea su checklist con IA."
+  },
+  "texto_redes": {
+    "hook": "✅ ¿Se te volvió a olvidar un paso importante? Desliza y aprende a evitarlo en 7 pasos.",
+    "body": "Con cualquier asistente de IA con opción gratuita conviertes una tarea repetitiva en una lista de verificación clara en unos 10 minutos: cerrar el local, preparar un viaje o entregar un pedido.",
+    "tags": "#Productividad #Checklist #HabilidadesIA"
+  }
+}

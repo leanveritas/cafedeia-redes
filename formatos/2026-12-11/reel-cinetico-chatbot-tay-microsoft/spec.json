@@ -1,0 +1,18 @@
+{
+  "slug": "chatbot-tay-microsoft",
+  "url": "https://cafedeia.com/chatbot-tay-microsoft/",
+  "guion": [
+    {"grande": "2016", "texto": "Microsoft presentó en Twitter a *Tay,* una IA que hablaba como una *adolescente.*"},
+    {"texto": "Prometía *aprender* de cada conversación. Ahí estuvo el *problema.*"},
+    {"grande": "«Repite»", "texto": "Si alguien le decía «repite después de mí», Tay *copiaba* la frase y la *publicaba.*"},
+    {"grande": "95.000", "texto": "tuits publicados, y una parte eran *insultos* que dieron la vuelta al mundo."},
+    {"grande": "16 horas", "texto": "Eso duró Tay en línea antes de que Microsoft la *apagara.*"},
+    {"texto": "Una IA refleja aquello con lo que se *alimenta.*"}
+  ],
+  "cierre": "La historia completa está en",
+  "texto_redes": {
+    "hook": "⏱️ 16 horas: eso duró en línea Tay, la IA de Microsoft que aprendió de lo peor de internet.",
+    "body": "En 2016, Tay hablaba como una adolescente y aprendía de cada conversación. Un grupo de usuarios se coordinó para llenarla de mensajes ofensivos, y Microsoft tuvo que apagarla en menos de un día.",
+    "tags": "#ChatbotTay #HistoriaDeLaIA #Curiosidades"
+  }
+}

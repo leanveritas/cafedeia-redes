@@ -1,0 +1,524 @@
+{
+ "slug": "test-de-turing",
+ "url": "https://cafedeia.com/test-de-turing-juego-imitacion/",
+ "escenas": [
+  {
+   "dur": 4.95,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "t": "1950",
+     "y": 390,
+     "size": 260,
+     "color": "azul",
+     "ini": 0.0,
+     "dur": 0.68,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "¿Pueden pensar\nlas máquinas?",
+     "y": 750,
+     "size": 140,
+     "color": "cafe",
+     "ini": 0.77,
+     "dur": 1.36,
+     "ancho": 980
+    },
+    {
+     "tipo": "trazo",
+     "puntos": [
+      [
+       200,
+       1080
+      ],
+      [
+       540,
+       1092
+      ],
+      [
+       880,
+       1076
+      ]
+     ],
+     "color": "caramelo",
+     "grosor": 12,
+     "ini": 2.21,
+     "dur": 0.34
+    },
+    {
+     "tipo": "texto",
+     "t": "La pregunta que se hizo\nAlan Turing",
+     "y": 1170,
+     "size": 78,
+     "color": "morado",
+     "ancho": 980,
+     "ini": 2.63,
+     "dur": 1.02
+    }
+   ]
+  },
+  {
+   "dur": 6.23,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "t": "Su respuesta: un juego",
+     "y": 360,
+     "size": 110,
+     "color": "cafe",
+     "ini": 0.0,
+     "dur": 0.85,
+     "ancho": 980
+    },
+    {
+     "tipo": "caja",
+     "caja": [
+      310,
+      580,
+      770,
+      750
+     ],
+     "color": "azul",
+     "ini": 0.94,
+     "dur": 0.51
+    },
+    {
+     "tipo": "texto",
+     "t": "Interrogador",
+     "y": 620,
+     "size": 84,
+     "color": "azul",
+     "ini": 1.36,
+     "dur": 0.51,
+     "ancho": 980
+    },
+    {
+     "tipo": "flecha",
+     "de": [
+      470,
+      760
+     ],
+     "a": [
+      300,
+      1020
+     ],
+     "color": "cafe",
+     "ini": 1.95,
+     "dur": 0.34
+    },
+    {
+     "tipo": "flecha",
+     "de": [
+      610,
+      760
+     ],
+     "a": [
+      780,
+      1020
+     ],
+     "color": "cafe",
+     "ini": 2.29,
+     "dur": 0.34
+    },
+    {
+     "tipo": "caja",
+     "caja": [
+      110,
+      1040,
+      490,
+      1210
+     ],
+     "color": "caramelo",
+     "ini": 2.63,
+     "dur": 0.42
+    },
+    {
+     "tipo": "texto",
+     "t": "Persona",
+     "x": 300,
+     "y": 1080,
+     "size": 84,
+     "color": "caramelo",
+     "ini": 2.98,
+     "dur": 0.34,
+     "ancho": 980
+    },
+    {
+     "tipo": "caja",
+     "caja": [
+      590,
+      1040,
+      970,
+      1210
+     ],
+     "color": "morado",
+     "ini": 3.31,
+     "dur": 0.42
+    },
+    {
+     "tipo": "texto",
+     "t": "Máquina",
+     "x": 780,
+     "y": 1080,
+     "size": 84,
+     "color": "morado",
+     "ini": 3.65,
+     "dur": 0.34,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "«El juego de la imitación»",
+     "y": 1320,
+     "size": 92,
+     "color": "cafe",
+     "ini": 4.08,
+     "dur": 0.85,
+     "ancho": 980
+    }
+   ]
+  },
+  {
+   "dur": 6.06,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "t": "Solo por mensajes escritos",
+     "y": 360,
+     "size": 104,
+     "color": "cafe",
+     "ancho": 980,
+     "ini": 0.0,
+     "dur": 0.85
+    },
+    {
+     "tipo": "caja",
+     "caja": [
+      140,
+      560,
+      640,
+      680
+     ],
+     "color": "azul",
+     "ini": 0.94,
+     "dur": 0.42
+    },
+    {
+     "tipo": "trazo",
+     "puntos": [
+      [
+       180,
+       605
+      ],
+      [
+       460,
+       608
+      ]
+     ],
+     "color": "azul",
+     "grosor": 10,
+     "ini": 1.36,
+     "dur": 0.21
+    },
+    {
+     "tipo": "trazo",
+     "puntos": [
+      [
+       180,
+       640
+      ],
+      [
+       380,
+       642
+      ]
+     ],
+     "color": "azul",
+     "grosor": 10,
+     "ini": 1.57,
+     "dur": 0.17
+    },
+    {
+     "tipo": "caja",
+     "caja": [
+      440,
+      730,
+      940,
+      850
+     ],
+     "color": "morado",
+     "ini": 1.78,
+     "dur": 0.42
+    },
+    {
+     "tipo": "texto",
+     "t": "?",
+     "x": 690,
+     "y": 728,
+     "size": 110,
+     "color": "morado",
+     "ini": 2.21,
+     "dur": 0.17,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "Si no distingue a la máquina\nde la persona…",
+     "y": 960,
+     "size": 88,
+     "color": "cafe",
+     "ancho": 980,
+     "ini": 2.46,
+     "dur": 1.19
+    },
+    {
+     "tipo": "texto",
+     "t": "¿se comporta de forma\ninteligente?",
+     "y": 1210,
+     "size": 92,
+     "color": "azul",
+     "ancho": 980,
+     "ini": 3.74,
+     "dur": 1.02
+    }
+   ]
+  },
+  {
+   "dur": 6.24,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "t": "Su predicción",
+     "y": 360,
+     "size": 120,
+     "color": "cafe",
+     "ini": 0.0,
+     "dur": 0.68,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "en unos 50 años…",
+     "y": 520,
+     "size": 84,
+     "color": "caramelo",
+     "ini": 0.77,
+     "dur": 0.68,
+     "ancho": 980
+    },
+    {
+     "tipo": "circulo",
+     "centro": [
+      540,
+      840
+     ],
+     "r": 190,
+     "color": "morado",
+     "grosor": 11,
+     "ini": 1.53,
+     "dur": 0.59
+    },
+    {
+     "tipo": "texto",
+     "t": "70 %",
+     "y": 750,
+     "size": 150,
+     "color": "morado",
+     "ini": 2.12,
+     "dur": 0.51,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "un interrogador no acertaría\nmás del 70 % de las veces",
+     "y": 1080,
+     "size": 80,
+     "color": "cafe",
+     "ancho": 980,
+     "ini": 2.72,
+     "dur": 1.36
+    },
+    {
+     "tipo": "texto",
+     "t": "tras 5 minutos de preguntas",
+     "y": 1350,
+     "size": 80,
+     "color": "azul",
+     "ini": 4.17,
+     "dur": 0.77,
+     "ancho": 980
+    }
+   ]
+  },
+  {
+   "dur": 5.8,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "t": "2014",
+     "y": 360,
+     "size": 230,
+     "color": "azul",
+     "ini": 0.0,
+     "dur": 0.59,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "Un chatbot llamado\nEugene Goostman",
+     "y": 660,
+     "size": 92,
+     "color": "cafe",
+     "ancho": 980,
+     "ini": 0.68,
+     "dur": 1.1
+    },
+    {
+     "tipo": "texto",
+     "t": "convenció al 33 %\nde los jueces",
+     "y": 910,
+     "size": 92,
+     "color": "morado",
+     "ancho": 980,
+     "ini": 1.87,
+     "dur": 1.02
+    },
+    {
+     "tipo": "trazo",
+     "puntos": [
+      [
+       230,
+       1145
+      ],
+      [
+       540,
+       1155
+      ],
+      [
+       850,
+       1140
+      ]
+     ],
+     "color": "caramelo",
+     "grosor": 12,
+     "ini": 2.98,
+     "dur": 0.34
+    },
+    {
+     "tipo": "texto",
+     "t": "y muchos especialistas\nlo discutieron",
+     "y": 1210,
+     "size": 84,
+     "color": "cafe",
+     "ancho": 980,
+     "ini": 3.4,
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "dur": 5.46,
+   "portada": true,
+   "elementos": [
+    {
+     "tipo": "texto",
+     "t": "La lección",
+     "y": 360,
+     "size": 120,
+     "color": "caramelo",
+     "ini": 0.0,
+     "dur": 0.59,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "Sonar convincente\nno es lo mismo\nque tener razón",
+     "y": 580,
+     "size": 130,
+     "color": "cafe",
+     "ini": 0.68,
+     "dur": 1.87,
+     "ancho": 980
+    },
+    {
+     "tipo": "trazo",
+     "puntos": [
+      [
+       180,
+       1060
+      ],
+      [
+       540,
+       1072
+      ],
+      [
+       900,
+       1056
+      ]
+     ],
+     "color": "azul",
+     "grosor": 13,
+     "ini": 2.63,
+     "dur": 0.34
+    },
+    {
+     "tipo": "texto",
+     "t": "Verificar sigue siendo\ntarea humana",
+     "y": 1130,
+     "size": 86,
+     "color": "morado",
+     "ancho": 980,
+     "ini": 3.06,
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "dur": 3.96,
+   "elementos": [
+    {
+     "tipo": "logo",
+     "y": 480,
+     "size": 260,
+     "ini": 0.0,
+     "dur": 0.42
+    },
+    {
+     "tipo": "texto",
+     "t": "Lee la historia completa en",
+     "y": 830,
+     "size": 84,
+     "color": "cafe",
+     "ini": 0.34,
+     "dur": 0.77,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "cafedeia.com",
+     "y": 940,
+     "size": 120,
+     "color": "azul",
+     "ini": 1.1,
+     "dur": 0.59,
+     "ancho": 980
+    },
+    {
+     "tipo": "texto",
+     "t": "Guárdalo y compártelo",
+     "y": 1160,
+     "size": 90,
+     "color": "morado",
+     "ini": 1.78,
+     "dur": 0.68,
+     "ancho": 980
+    }
+   ]
+  }
+ ],
+ "texto_redes": {
+  "hook": "🤖 En 1950, Alan Turing se preguntó si las máquinas podían pensar… y respondió con un juego.",
+  "body": "El «juego de la imitación», hoy llamado test de Turing, no mide si una máquina entiende, sino si parece humana al conversar. Por eso sonar convincente no es lo mismo que tener razón.",
+  "tags": "#TestDeTuring #AlanTuring #HistoriaDeLaIA"
+ }
+}
