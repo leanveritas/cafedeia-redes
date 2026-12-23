@@ -9,6 +9,8 @@ import re, base64, asyncio, os, sys, json
 from playwright.async_api import async_playwright
 HERE=os.path.dirname(os.path.abspath(__file__))
 F="/usr/share/fonts/truetype/google-fonts/Poppins-"
+# Respaldo sin fuentes del sistema: Poppins de npm (@fontsource/poppins) si se indica FONTSOURCE_DIR
+FS=os.environ.get("FONTSOURCE_DIR")
 b64=lambda p: base64.b64encode(open(p,"rb").read()).decode()
 ICON={"dark":b64(os.path.join(HERE,"icon_claro.png")),"light":b64(os.path.join(HERE,"icon_oscuro.png"))}
 CAT={"HABILIDAD DEL DÍA":"#7eaa78","GUÍAS PRÁCTICAS":"#7eaa78","CURIOSIDAD":"#d2a05a","INVESTIGACIÓN":"#9a86e0",
@@ -82,6 +84,8 @@ pre.code{margin:0;padding:26px 30px;font:25px/1.6 PM;color:#f3e6d3;background:#1
 .cmp .y{color:#5f9a58;font-size:30px}.cmp .n{color:#d9708c;font-size:30px}.cmp .r span:first-child{text-align:left;color:#2b1b14}
 .cmp .hd{background:#7eaa78;color:#2b1b14;font-family:PB}.cmp .best{background:rgba(46,230,255,.18)}.cmp .best span:nth-child(2){color:#b44cff;font-size:34px;text-shadow:0 0 10px rgba(180,76,255,.7)}
 '''.replace("F%",F)
+if FS:
+    CSS=CSS.replace("url(file://"+F+"Bold.ttf)","url(file://"+FS+"/poppins-latin-700-normal.woff2)").replace("url(file://"+F+"Medium.ttf)","url(file://"+FS+"/poppins-latin-500-normal.woff2)").replace("url(file://"+F+"Regular.ttf)","url(file://"+FS+"/poppins-latin-400-normal.woff2)")
 
 def page(c,theme):
     pc=CAT[c["cat"]]
@@ -113,7 +117,8 @@ async def main():
     textos(spec,out)
     from PIL import Image
     async with async_playwright() as p:
-        b=await p.chromium.launch(); pg=await b.new_page(viewport={"width":1080,"height":1350})
+        exe=os.environ.get("CHROMIUM_PATH")
+        b=await (p.chromium.launch(executable_path=exe,args=["--no-sandbox","--disable-gpu","--single-process","--no-zygote"]) if exe else p.chromium.launch()); pg=await b.new_page(viewport={"width":1080,"height":1350})
         for i,c in enumerate(spec):
             theme=c.get("theme") or (first if i%2==0 else other[first])
             fn=os.path.join(out,f'{i+1:02d}-{c["slug"]}.html'); open(fn,"w").write(page(c,theme))
